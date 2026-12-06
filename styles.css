@@ -1,0 +1,164 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f1f5f9;
+  --card-bg: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #cbd5e1;
+  --primary: #0f3d7a;
+  --primary-hover: #0a2d5c;
+  --accent-bg: #e0ecff;
+  --error: #b91c1c;
+  --success: #15803d;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(160deg, #e2e8f0 0%, #f8fafc 100%);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 28px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: var(--accent-bg);
+  padding: 5px 10px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.field-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+#lr-input {
+  width: 100%;
+  padding: 13px 14px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text);
+  background: #ffffff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+#lr-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(15, 61, 122, 0.15);
+}
+
+#submit-btn,
+#print-number-btn,
+#whatsapp-btn {
+  width: 100%;
+  padding: 13px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+#submit-btn {
+  margin-top: 16px;
+  background: var(--primary);
+}
+
+#submit-btn:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+#print-number-btn {
+  margin-top: 10px;
+  background: #334155;
+}
+
+#print-number-btn:hover:not(:disabled) {
+  background: #1e293b;
+}
+
+#whatsapp-btn {
+  margin-top: 10px;
+  background: #16a34a;
+}
+
+#whatsapp-btn:hover:not(:disabled) {
+  background: #15803d;
+}
+
+#submit-btn:active:not(:disabled),
+#print-number-btn:active:not(:disabled),
+#whatsapp-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+#submit-btn:disabled,
+#print-number-btn:disabled,
+#whatsapp-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.status {
+  min-height: 20px;
+  margin: 14px 0 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status.error {
+  color: var(--error);
+}
+
+.status.success {
+  color: var(--success);
+}

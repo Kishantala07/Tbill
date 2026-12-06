@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L.R. No. Bill Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-labelledby="page-title">
+      <div class="badge">
+        New Balaji Transport Company 
+      </div>
+      <h1 id="page-title">Kishan Enter L.R. No.</h1>
+      <p class="subtitle">બિલ્ટી (billti) PDF ડાઉનલોડ કરવા માટે નીચેી બિલ્ટી નંબર અથવા લખાણ ટાઈપ કરો અને સબમિટ કરો.</p>
+      
+      <form id="lr-form" novalidate>
+        <label class="field-label" for="lr-input">L.R. No.</label>
+        <input
+          id="lr-input"
+          name="lrNumber"
+          type="text"
+          placeholder="e.g. 1025 or NBTC-1025"
+          autocomplete="off"
+          autofocus
+          required
+        />
+        <button id="submit-btn" type="submit">Submit to Download Bill PDF</button>
+        <button id="print-number-btn" type="button">Print Number Only</button>
+        <button id="whatsapp-btn" type="button">Share to WhatsApp</button>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="pdf-lib.min.js"></script>
+  <script src="bill-pdf-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
